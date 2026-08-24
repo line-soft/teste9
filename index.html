@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <meta name="theme-color" content="#f4a6bd">
+
+    <title>Amor e Noivos | Moda para Momentos Inesquecíveis</title>
+
+    <meta
+        name="description"
+        content="Amor e Noivos — vestidos e trajes para noivas, noivos, damas e momentos especiais."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #fff;
+            color: #151515;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        /* =========================================================
+           VARIÁVEIS
+        ========================================================= */
+
+        :root {
+            --pink: #e9a0b8;
+            --pink-dark: #c96f91;
+            --pink-light: #fff0f5;
+            --black: #111111;
+            --white: #ffffff;
+            --gray: #777777;
+            --border: #eeeeee;
+        }
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 82px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 7%;
+
+            background: rgba(255,255,255,.94);
+            backdrop-filter: blur(14px);
+
+            border-bottom: 1px solid rgba(0,0,0,.06);
+
+            z-index: 999;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-main {
+            font-family: 'DM Serif Display', serif;
+            font-size: 29px;
+            letter-spacing: .5px;
+        }
+
+        .logo-main span {
+            color: var(--pink-dark);
+        }
+
+        .logo-sub {
+            font-size: 8px;
+            letter-spacing: 4px;
+            margin-top: 6px;
+            color: #777;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--pink-dark);
+            transition: .3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-btn {
+            background: var(--black);
+            color: white;
+            padding: 14px 22px;
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: .3s;
+        }
+
+        .header-btn:hover {
+            background: var(--pink-dark);
+            transform: translateY(-2px);
+        }
+
+        .menu-btn {
+            display: none;
+            border: 0;
+            background: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .hero {
+            min-height: 100vh;
+            padding-top: 82px;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+
+            background:
+                radial-gradient(circle at 80% 20%, #ffe3eb 0%, transparent 35%),
+                #fff;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            padding: 80px 8%;
+        }
+
+        .eyebrow {
+            color: var(--pink-dark);
+            font-size: 11px;
+            letter-spacing: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(55px, 6vw, 88px);
+            font-weight: 400;
+            line-height: .95;
+            max-width: 650px;
+        }
+
+        .hero h1 span {
+            color: var(--pink-dark);
+        }
+
+        .hero-text {
+            max-width: 500px;
+            color: #666;
+            line-height: 1.9;
+            font-size: 15px;
+            margin-top: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 17px 28px;
+            border-radius: 40px;
+
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            transition: .3s;
+        }
+
+        .btn-black {
+            background: var(--black);
+            color: white;
+        }
+
+        .btn-black:hover {
+            background: var(--pink-dark);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid #222;
+        }
+
+        .btn-outline:hover {
+            background: var(--pink-light);
+            border-color: var(--pink-dark);
+            transform: translateY(-3px);
+        }
+
+        .hero-visual {
+            position: relative;
+            min-height: 650px;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #f9d5df,
+                    #fff 45%,
+                    #e9a0b8
+                );
+        }
+
+        .hero-visual::before {
+            content: "";
+            position: absolute;
+
+            width: 480px;
+            height: 480px;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,.8);
+
+            top: 50%;
+            left: 50%;
+
+            transform: translate(-50%, -50%);
+        }
+
+        .hero-card {
+            position: absolute;
+
+            width: 280px;
+            height: 390px;
+
+            background: #fff;
+
+            top: 50%;
+            left: 50%;
+
+            transform: translate(-50%, -50%) rotate(-5deg);
+
+            box-shadow: 0 30px 70px rgba(0,0,0,.15);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            overflow: hidden;
+        }
+
+        .dress-shape {
+            position: relative;
+            width: 150px;
+            height: 300px;
+        }
+
+        .dress-top {
+            position: absolute;
+            width: 65px;
+            height: 95px;
+            left: 43px;
+            top: 15px;
+
+            background: white;
+
+            border-radius: 35px 35px 12px 12px;
+
+            box-shadow: 0 3px 15px rgba(0,0,0,.08);
+        }
+
+        .dress-waist {
+            position: absolute;
+            width: 72px;
+            height: 35px;
+            left: 39px;
+            top: 88px;
+
+            background: white;
+
+            border-radius: 0 0 40px 40px;
+        }
+
+        .dress-skirt {
+            position: absolute;
+
+            left: 0;
+            top: 105px;
+
+            width: 150px;
+            height: 190px;
+
+            background:
+                linear-gradient(
+                    130deg,
+                    #fff,
+                    #f8e9ee,
+                    #fff
+                );
+
+            clip-path: polygon(
+                37% 0,
+                63% 0,
+                100% 100%,
+                0 100%
+            );
+
+            border-radius: 0 0 20px 20px;
+        }
+
+        .flower {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--pink);
+            opacity: .6;
+        }
+
+        .flower.one {
+            top: 22%;
+            left: 15%;
+        }
+
+        .flower.two {
+            top: 70%;
+            left: 12%;
+        }
+
+        .flower.three {
+            top: 30%;
+            right: 15%;
+        }
+
+        .flower.four {
+            top: 75%;
+            right: 18%;
+        }
+
+        /* =========================================================
+           MARQUEE
+        ========================================================= */
+
+        .marquee {
+            background: var(--black);
+            color: white;
+
+            padding: 18px 0;
+
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-track {
+            display: inline-block;
+
+            animation: marquee 18s linear infinite;
+
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+        }
+
+        .marquee-track span {
+            color: var(--pink);
+            margin: 0 30px;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* =========================================================
+           SOBRE
+        ========================================================= */
+
+        section {
+            padding: 110px 8%;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 60px;
+        }
+
+        .section-label {
+            color: var(--pink-dark);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(42px, 5vw, 65px);
+            line-height: 1;
+            font-weight: 400;
+        }
+
+        .section-title span {
+            color: var(--pink-dark);
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 90px;
+            align-items: center;
+        }
+
+        .about-visual {
+            min-height: 500px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #111,
+                    #292929
+                );
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-visual::before {
+            content: "AMOR";
+
+            position: absolute;
+
+            font-family: 'DM Serif Display', serif;
+            font-size: 170px;
+
+            color: rgba(255,255,255,.04);
+
+            transform: rotate(-90deg);
+
+            left: -80px;
+            top: 150px;
+        }
+
+        .about-box {
+            position: absolute;
+
+            right: 45px;
+            bottom: 45px;
+
+            width: 250px;
+
+            padding: 30px;
+
+            background: var(--pink);
+
+            color: #111;
+        }
+
+        .about-box strong {
+            font-family: 'DM Serif Display', serif;
+            font-size: 40px;
+            display: block;
+        }
+
+        .about-box p {
+            font-size: 11px;
+            line-height: 1.6;
+            margin-top: 8px;
+        }
+
+        .about-text p {
+            color: #666;
+            line-height: 2;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* =========================================================
+           CATEGORIAS
+        ========================================================= */
+
+        .categories {
+            background: var(--pink-light);
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .category {
+            min-height: 300px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            background: var(--black);
+
+            display: flex;
+            align-items: flex-end;
+
+            padding: 28px;
+
+            transition: .4s;
+        }
+
+        .category:hover {
+            transform: translateY(-8px);
+        }
+
+        .category::before {
+            content: "";
+
+            position: absolute;
+
+            width: 200px;
+            height: 200px;
+
+            border-radius: 50%;
+
+            background: var(--pink);
+
+            opacity: .7;
+
+            top: -50px;
+            right: -50px;
+        }
+
+        .category:nth-child(2)::before {
+            background: white;
+        }
+
+        .category:nth-child(3)::before {
+            background: #d17b99;
+        }
+
+        .category:nth-child(4)::before {
+            background: #eee;
+        }
+
+        .category-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+        }
+
+        .category h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 32px;
+            font-weight: 400;
+        }
+
+        .category p {
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 8px;
+            opacity: .7;
+        }
+
+        /* =========================================================
+           EXPERIÊNCIA
+        ========================================================= */
+
+        .experience {
+            text-align: center;
+            background: #111;
+            color: white;
+        }
+
+        .experience .section-title {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .experience .section-title span {
+            color: var(--pink);
+        }
+
+        .experience-text {
+            max-width: 600px;
+            margin: 30px auto 0;
+
+            color: #aaa;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .experience-grid {
+            margin-top: 70px;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+        }
+
+        .experience-item {
+            padding: 45px 20px;
+            border-right: 1px solid #333;
+        }
+
+        .experience-item:last-child {
+            border-right: none;
+        }
+
+        .experience-number {
+            font-family: 'DM Serif Display', serif;
+            font-size: 48px;
+            color: var(--pink);
+        }
+
+        .experience-item h3 {
+            margin-top: 8px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* =========================================================
+           CTA
+        ========================================================= */
+
+        .cta {
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff,
+                    #ffe7ef
+                );
+
+            text-align: center;
+        }
+
+        .cta .section-title {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .cta p {
+            max-width: 550px;
+            margin: 25px auto 35px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* =========================================================
+           LOCALIZAÇÃO
+        ========================================================= */
+
+        .location {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 500px;
+        }
+
+        .location-info {
+            padding: 90px 10%;
+            background: #f8f8f8;
+
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .location-info p {
+            color: #666;
+            line-height: 1.8;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .address {
+            margin-top: 30px;
+
+            padding: 25px;
+
+            border-left: 3px solid var(--pink-dark);
+
+            background: white;
+        }
+
+        .address strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .location-map {
+            background:
+                linear-gradient(
+                    135deg,
+                    #e8b0c0,
+                    #111
+                );
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-card {
+            width: 280px;
+            padding: 35px;
+
+            background: rgba(255,255,255,.94);
+
+            text-align: center;
+
+            box-shadow: 0 20px 50px rgba(0,0,0,.2);
+        }
+
+        .map-card span {
+            font-size: 35px;
+        }
+
+        .map-card h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 27px;
+            margin: 12px 0;
+        }
+
+        .map-card p {
+            font-size: 11px;
+            line-height: 1.7;
+            color: #666;
+        }
+
+        /* =========================================================
+           INSTAGRAM
+        ========================================================= */
+
+        .instagram {
+            text-align: center;
+        }
+
+        .instagram p {
+            color: #777;
+            margin: 20px auto 30px;
+        }
+
+        .instagram-btn {
+            display: inline-flex;
+
+            padding: 15px 28px;
+
+            border: 1px solid #111;
+            border-radius: 30px;
+
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+
+            transition: .3s;
+        }
+
+        .instagram-btn:hover {
+            background: var(--black);
+            color: white;
+        }
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            background: #0d0d0d;
+            color: white;
+
+            padding: 60px 8% 30px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding-bottom: 40px;
+
+            border-bottom: 1px solid #292929;
+        }
+
+        .footer-logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 36px;
+        }
+
+        .footer-logo span {
+            color: var(--pink);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social {
+            width: 42px;
+            height: 42px;
+
+            border: 1px solid #444;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 11px;
+
+            transition: .3s;
+        }
+
+        .social:hover {
+            background: var(--pink);
+            border-color: var(--pink);
+            color: #111;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+
+            padding-top: 25px;
+
+            color: #666;
+
+            font-size: 10px;
+        }
+
+        /* =========================================================
+           WHATSAPP
+        ========================================================= */
+
+        .whatsapp {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 62px;
+            height: 62px;
+
+            background: #25D366;
+            color: white;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 25px;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+
+            z-index: 998;
+
+            transition: .3s;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.08);
+        }
+
+        /* =========================================================
+           ANIMAÇÃO
+        ========================================================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: 1s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================================
+           MOBILE
+        ========================================================= */
+
+        @media (max-width: 900px) {
+
+            header {
+                height: 70px;
+                padding: 0 6%;
+            }
+
+            nav {
+                display: none;
+
+                position: absolute;
+
+                top: 70px;
+                left: 0;
+
+                width: 100%;
+
+                background: white;
+
+                padding: 25px;
+
+                flex-direction: column;
+
+                box-shadow: 0 15px 30px rgba(0,0,0,.08);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .header-btn {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                padding: 100px 7% 70px;
+            }
+
+            .hero-visual {
+                min-height: 500px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .location {
+                grid-template-columns: 1fr;
+            }
+
+            .location-map {
+                min-height: 400px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 80px 6%;
+            }
+
+            .hero h1 {
+                font-size: 55px;
+            }
+
+            .hero-text {
+                font-size: 13px;
+            }
+
+            .hero-visual {
+                min-height: 430px;
+            }
+
+            .hero-card {
+                width: 230px;
+                height: 330px;
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .category {
+                min-height: 230px;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-item {
+                border-right: none;
+                border-bottom: 1px solid #333;
+            }
+
+            .experience-item:last-child {
+                border-bottom: none;
+            }
+
+            .footer-top,
+            .footer-bottom {
+                flex-direction: column;
+                gap: 25px;
+                text-align: center;
+            }
+
+            .whatsapp {
+                width: 55px;
+                height: 55px;
+                right: 18px;
+                bottom: 18px;
+            }
+
+            .about-visual {
+                min-height: 400px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+    <a href="#inicio" class="logo">
+
+        <div class="logo-main">
+            Amor <span>e</span> Noivos
+        </div>
+
+        <div class="logo-sub">
+            MODA &amp; MOMENTOS
+        </div>
+
+    </a>
+
+    <nav id="nav">
+
+        <a href="#inicio">Início</a>
+
+        <a href="#sobre">Sobre</a>
+
+        <a href="#colecoes">Coleções</a>
+
+        <a href="#experiencia">Experiência</a>
+
+        <a href="#localizacao">Localização</a>
+
+    </nav>
+
+    <a
+        class="header-btn"
+        href="https://www.instagram.com/amorenoivos/"
+        target="_blank"
+    >
+        Instagram
+    </a>
+
+    <button class="menu-btn" id="menuBtn">
+        ☰
+    </button>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<main id="inicio">
+
+    <section class="hero">
+
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">
+                Amor e Noivos
+            </div>
+
+            <h1>
+                O vestido perfeito
+                para o seu
+                <span>momento.</span>
+            </h1>
+
+            <p class="hero-text">
+                Cada história de amor merece um visual inesquecível.
+                Encontre o traje que combina com você, com seu estilo
+                e com o momento que ficará para sempre na memória.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#colecoes"
+                    class="btn btn-black"
+                >
+                    Conheça nossas opções
+                </a>
+
+                <a
+                    href="https://www.instagram.com/amorenoivos/"
+                    target="_blank"
+                    class="btn btn-outline"
+                >
+                    Ver Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="flower one"></div>
+            <div class="flower two"></div>
+            <div class="flower three"></div>
+            <div class="flower four"></div>
+
+            <div class="hero-card">
+
+                <div class="dress-shape">
+
+                    <div class="dress-top"></div>
+
+                    <div class="dress-waist"></div>
+
+                    <div class="dress-skirt"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MARQUEE
+    ====================================================== -->
+
+    <div class="marquee">
+
+        <div class="marquee-track">
+
+            AMOR • ELEGÂNCIA • ESTILO • MOMENTOS INESQUECÍVEIS
+
+            <span>♥</span>
+
+            AMOR • ELEGÂNCIA • ESTILO • MOMENTOS INESQUECÍVEIS
+
+            <span>♥</span>
+
+            AMOR • ELEGÂNCIA • ESTILO • MOMENTOS INESQUECÍVEIS
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         SOBRE
+    ====================================================== -->
+
+    <section id="sobre">
+
+        <div class="about">
+
+            <div class="about-visual reveal">
+
+                <div class="about-box">
+
+                    <strong>Amor</strong>
+
+                    <p>
+                        Porque cada detalhe faz parte
+                        de uma história que merece ser lembrada.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-text reveal">
+
+                <div class="section-label">
+                    Sobre nós
+                </div>
+
+                <h2 class="section-title">
+                    Mais que uma roupa.
+                    <span>Uma experiência.</span>
+                </h2>
+
+                <br>
+
+                <p>
+                    A Amor e Noivos foi pensada para acompanhar
+                    você em alguns dos momentos mais importantes
+                    da vida.
+                </p>
+
+                <p>
+                    Nosso objetivo é ajudar cada cliente a encontrar
+                    um traje que valorize sua personalidade, seu estilo
+                    e a importância de cada ocasião.
+                </p>
+
+                <p>
+                    Do primeiro olhar ao momento em que você se vê
+                    pronto para viver o grande dia, cada detalhe importa.
+                </p>
+
+                <a
+                    href="https://www.instagram.com/amorenoivos/"
+                    target="_blank"
+                    class="btn btn-black"
+                >
+                    Conheça a Amor e Noivos
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CATEGORIAS
+    ====================================================== -->
+
+    <section id="colecoes" class="categories">
+
+        <div class="section-header reveal">
+
+            <div class="section-label">
+                Para cada ocasião
+            </div>
+
+            <h2 class="section-title">
+                Encontre o seu
+                <span>estilo.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <div class="category reveal">
+
+                <div class="category-content">
+
+                    <h3>Noivas</h3>
+
+                    <p>
+                        O vestido para o seu grande dia
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="category reveal">
+
+                <div class="category-content">
+
+                    <h3>Noivos</h3>
+
+                    <p>
+                        Elegância para quem vai dizer sim
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="category reveal">
+
+                <div class="category-content">
+
+                    <h3>Damas</h3>
+
+                    <p>
+                        Delicadeza em cada detalhe
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="category reveal">
+
+                <div class="category-content">
+
+                    <h3>Eventos</h3>
+
+                    <p>
+                        Looks para ocasiões especiais
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         EXPERIÊNCIA
+    ====================================================== -->
+
+    <section id="experiencia" class="experience">
+
+        <div class="section-label">
+            Uma história feita de detalhes
+        </div>
+
+        <h2 class="section-title">
+            Seu momento merece
+            <span>ser inesquecível.</span>
+        </h2>
+
+        <p class="experience-text">
+            Escolher uma roupa para uma ocasião especial é mais
+            do que escolher uma peça. É encontrar algo que faça
+            você se sentir confiante, elegante e preparado para viver
+            aquele momento.
+        </p>
+
+
+        <div class="experience-grid">
+
+            <div class="experience-item">
+
+                <div class="experience-number">
+                    01
+                </div>
+
+                <h3>
+                    Estilo
+                </h3>
+
+            </div>
+
+
+            <div class="experience-item">
+
+                <div class="experience-number">
+                    02
+                </div>
+
+                <h3>
+                    Elegância
+                </h3>
+
+            </div>
+
+
+            <div class="experience-item">
+
+                <div class="experience-number">
+                    03
+                </div>
+
+                <h3>
+                    Personalidade
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CTA
+    ====================================================== -->
+
+    <section class="cta">
+
+        <div class="section-label">
+            Vamos conversar?
+        </div>
+
+        <h2 class="section-title">
+            Comece a planejar
+            o seu <span>grande momento.</span>
+        </h2>
+
+        <p>
+            Entre em contato com a Amor e Noivos e descubra
+            as opções disponíveis para você.
+        </p>
+
+        <a
+            href="#"
+            class="btn btn-black"
+            id="whatsappBtn"
+        >
+            Falar pelo WhatsApp
+        </a>
+
+    </section>
+
+
+    <!-- =====================================================
+         LOCALIZAÇÃO
+    ====================================================== -->
+
+    <section id="localizacao" class="location">
+
+        <div class="location-info">
+
+            <div class="section-label">
+                Visite nossa loja
+            </div>
+
+            <h2 class="section-title">
+                Venha nos
+                <span>conhecer.</span>
+            </h2>
+
+            <p>
+                Estamos esperando por você para tornar
+                sua escolha ainda mais especial.
+            </p>
+
+            <div class="address">
+
+                <strong>
+                    Amor e Noivos
+                </strong>
+
+                Av. Cônego de Vasconcelos, 104
+                <br>
+
+                Sala 305 — Bangu
+                <br>
+
+                Rio de Janeiro — RJ
+                <br>
+
+                CEP 21810-012
+
+            </div>
+
+            <br>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Av.+Cônego+de+Vasconcelos+104+Bangu+Rio+de+Janeiro"
+                target="_blank"
+                class="btn btn-black"
+            >
+                Como chegar
+            </a>
+
+        </div>
+
+
+        <div class="location-map">
+
+            <div class="map-card">
+
+                <span>♡</span>
+
+                <h3>
+                    Amor e Noivos
+                </h3>
+
+                <p>
+                    Av. Cônego de Vasconcelos, 104
+                    <br>
+                    Sala 305 — Bangu
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         INSTAGRAM
+    ====================================================== -->
+
+    <section class="instagram">
+
+        <div class="section-label">
+            Siga nossa história
+        </div>
+
+        <h2 class="section-title">
+            @amor<span>enoivos</span>
+        </h2>
+
+        <p>
+            Acompanhe nossas novidades, inspirações
+            e momentos especiais pelo Instagram.
+        </p>
+
+        <a
+            href="https://www.instagram.com/amorenoivos/"
+            target="_blank"
+            class="instagram-btn"
+        >
+            Acessar Instagram
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="footer-top">
+
+        <div class="footer-logo">
+            Amor <span>e</span> Noivos
+        </div>
+
+        <div class="footer-social">
+
+            <a
+                class="social"
+                href="https://www.instagram.com/amorenoivos/"
+                target="_blank"
+            >
+                IG
+            </a>
+
+            <a
+                class="social"
+                href="#"
+                id="footerWhatsApp"
+            >
+                WA
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div>
+            © <span id="year"></span> Amor e Noivos.
+            Todos os direitos reservados.
+        </div>
+
+        <div>
+            Moda • Elegância • Amor
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     WHATSAPP FLUTUANTE
+========================================================= -->
+
+<a
+    href="#"
+    class="whatsapp"
+    id="floatingWhatsApp"
+    aria-label="Falar pelo WhatsApp"
+>
+    ☎
+</a>
+
+
+<script>
+
+    /* =========================================================
+       CONFIGURAÇÕES
+    ========================================================= */
+
+    /*
+       TROQUE AQUI PELO WHATSAPP DA LOJA.
+
+       Exemplo:
+       5521999999999
+
+       NÃO coloque:
+       +55
+       espaços
+       parênteses
+       hífens
+    */
+
+    const whatsappNumber = "5521989182511";
+
+
+    /* =========================================================
+       MENSAGEM WHATSAPP
+    ========================================================= */
+
+    const message =
+        "Olá! Conheci a Amor e Noivos pelo site e gostaria de saber mais sobre os modelos e opções disponíveis.";
+
+
+    const whatsappURL =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+
+    document.getElementById("whatsappBtn").href = whatsappURL;
+
+    document.getElementById("footerWhatsApp").href = whatsappURL;
+
+    document.getElementById("floatingWhatsApp").href = whatsappURL;
+
+
+    /* =========================================================
+       MENU MOBILE
+    ========================================================= */
+
+    const menuBtn = document.getElementById("menuBtn");
+
+    const nav = document.getElementById("nav");
+
+    menuBtn.addEventListener("click", function () {
+
+        nav.classList.toggle("active");
+
+        if (nav.classList.contains("active")) {
+
+            menuBtn.innerHTML = "✕";
+
+        } else {
+
+            menuBtn.innerHTML = "☰";
+
+        }
+
+    });
+
+
+    /* Fecha o menu ao clicar em algum link */
+
+    document.querySelectorAll("nav a").forEach(link => {
+
+        link.addEventListener("click", function () {
+
+            nav.classList.remove("active");
+
+            menuBtn.innerHTML = "☰";
+
+        });
+
+    });
+
+
+    /* =========================================================
+       ANIMAÇÃO AO ROLAR
+    ========================================================= */
+
+    const reveals =
+        document.querySelectorAll(".reveal");
+
+
+    const observer =
+        new IntersectionObserver(
+
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("active");
+
+                    }
+
+                });
+
+            },
+
+            {
+                threshold: 0.12
+            }
+
+        );
+
+
+    reveals.forEach(element => {
+
+        observer.observe(element);
+
+    });
+
+
+    /* =========================================================
+       ANO AUTOMÁTICO
+    ========================================================= */
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+
+    /* =========================================================
+       HEADER AO ROLAR
+    ========================================================= */
+
+    window.addEventListener("scroll", function () {
+
+        const header =
+            document.querySelector("header");
+
+        if (window.scrollY > 50) {
+
+            header.style.boxShadow =
+                "0 8px 30px rgba(0,0,0,.07)";
+
+        } else {
+
+            header.style.boxShadow = "none";
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
